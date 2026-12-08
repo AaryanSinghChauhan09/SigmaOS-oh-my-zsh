@@ -3,7 +3,7 @@ name = "SigmaOS-oh-my-zsh"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS oh-my-zsh component"
+description = "SigmaOS oh-my-zsh component - backend dispatch"
 
 [lib]
 name = "oh_my_zsh"
