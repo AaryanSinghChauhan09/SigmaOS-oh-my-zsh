@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-oh-my-zsh
 - **Description:** Oh My Zsh component for SigmaOS
-- **Implementation:** Rust crate — 3 source file(s), ~634 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~692 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** Implement oh-my-zsh framework model (2026-12-09)
+- **Working tree:** clean
 
 ## Connection status
 
