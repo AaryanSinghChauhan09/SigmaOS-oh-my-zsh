@@ -1,6 +1,6 @@
 ---
 name: sigmaos-oh-my-zsh-maintenance
-description: Maintain SigmaOS-oh-my-zsh (system): Oh My Zsh component for SigmaOS
+description: "Maintain SigmaOS-oh-my-zsh (system): Oh My Zsh component for SigmaOS"
 ---
 
 # SigmaOS-oh-my-zsh Maintenance & Parity Skill
