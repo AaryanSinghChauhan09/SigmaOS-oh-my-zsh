@@ -4,7 +4,7 @@ Oh My Zsh component for SigmaOS
 
 ## Overview
 
-`SigmaOS-oh-my-zsh` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-oh-my-zsh` — oh-my-zsh framework manager - backend dispatch over system zsh installs. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
