@@ -7,7 +7,7 @@ description = "oh-my-zsh framework manager - backend dispatch over system zsh in
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-oh-my-zsh"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
