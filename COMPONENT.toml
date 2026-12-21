@@ -3,7 +3,7 @@ name = "SigmaOS-oh-my-zsh"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Oh My Zsh component for SigmaOS"
+description = "oh-my-zsh framework manager - backend dispatch over system zsh installs"
 upstream = []
 
 [contract]
