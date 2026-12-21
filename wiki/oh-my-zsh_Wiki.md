@@ -1,6 +1,6 @@
 # SigmaOS-oh-my-zsh Component Wiki
 
-Oh My Zsh component for SigmaOS
+oh-my-zsh framework manager - backend dispatch over system zsh installs
 
 ## Component contract
 
