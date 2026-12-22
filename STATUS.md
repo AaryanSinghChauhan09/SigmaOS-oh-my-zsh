@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Oh My Zsh component for SigmaOS
+- **Description:** oh-my-zsh framework manager - backend dispatch over system zsh installs
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-oh-my-zsh` · Version `0.1.0` · Kind `shell_framework` · Category `Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-oh-my-zsh
 
-- **Description:** Oh My Zsh component for SigmaOS
+- **Description:** oh-my-zsh framework manager - backend dispatch over system zsh installs
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~692 non-empty LOC
 - **Tests:** `tests/` present
