@@ -4,7 +4,7 @@ oh-my-zsh framework manager - backend dispatch over system zsh installs
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-oh-my-zsh`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
