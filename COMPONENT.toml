@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "oh-my-zsh framework manager - backend dispatch over system zsh installs"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
